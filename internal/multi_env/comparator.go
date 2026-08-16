@@ -102,7 +102,7 @@ func CompareEnvironments(stateFiles map[string]string, workspace string) ([]map[
 					}
 					if len(nonProdVals) == 1 {
 						for nonProdVal := range nonProdVals {
-							if prodStr == nonProdVal {
+							if prodStr != nonProdVal {
 								isProdUnique = true
 							}
 						}
